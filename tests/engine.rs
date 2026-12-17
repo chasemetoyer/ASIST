@@ -1246,13 +1246,18 @@ fn each_limit_of_a_mandate_blocks_its_ticket_with_the_reason() {
     let endless = objective(&s, "Endless", more, json!({ "limits": { "maxAssignments": 2 } }));
     let slow = objective(&s, "Slow", hang(), json!({ "limits": { "assignmentMinutes": 1, "maxAttempts": 1 } }));
     // An assignment's agent time runs from its process's start to MROS recording its end, so it
-    // is its sleep plus overhead: about 0.1 s here, and 0.8 s or more on a busy CI runner. Two
-    // 4 s assignments use up its 7 s; one alone would need 3 s of overhead to.
+    // is its sleep plus overhead: about 0.1 s here, and 3 s or more on a busy CI runner. The engine
+    // checks agent time before it starts an assignment (`dispatch::limit_reached`), so a quick
+    // first assignment and an 11 s second one use up its 10 s whatever the overhead; the first
+    // alone would need 10 s of overhead to.
     let costly = objective(
         &s,
         "Costly",
-        json!({ "attempts": [ { "steps": [ { "sleep": 4 } ], "report": { "kind": "progress", "summary": "more" } } ] }),
-        json!({ "limits": { "wallClockMinutes": 7, "assignmentMinutes": 30 } }),
+        json!({ "attempts": [
+            { "report": { "kind": "progress", "summary": "more" } },
+            { "steps": [ { "sleep": 11 } ], "report": { "kind": "progress", "summary": "more" } }
+        ] }),
+        json!({ "limits": { "wallClockMinutes": 10, "assignmentMinutes": 30 } }),
     );
 
     let t = wait_for(&s, &endless, &["blocked"], 30);
@@ -1267,7 +1272,7 @@ fn each_limit_of_a_mandate_blocks_its_ticket_with_the_reason() {
     let t = wait_for(&s, &costly, &["blocked"], 60);
     assert!(t["ticket"]["reason"].as_str().unwrap().contains("minutes of agent time"), "{t}");
     assert!(effects_of(&t, "notify").iter().any(|e| e["body"]["reason"].as_str().unwrap_or_default().contains("minutes of agent time")), "you are told: {t}");
-    assert_eq!(assignments(&t).len(), 2, "two assignments of 4 s use up 7 seconds");
+    assert_eq!(assignments(&t).len(), 2, "a quick assignment and an 11 s one use up 10 seconds");
 }
 
 #[test]
