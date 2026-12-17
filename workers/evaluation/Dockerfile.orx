@@ -1,0 +1,16 @@
+# R1.0: MROS's own `orx` built for Linux, from the MROS that builds it: its `src/orx.rs`, the
+# crate in workers/evaluation/orx, and that crate's Cargo.lock (MROS's own crates). Built with
+# no network at all: `docker build --network none`, cargo offline and locked, its crates
+# vendored from your local cargo cache (workers/evaluation/vendor-orx.sh). The compiler is the
+# version and commit MROS is built with (rustc 1.92.0, ded5c06cf), pinned by digest. The last
+# stage holds the binary only.
+FROM rust:1.92.0-slim-bookworm@sha256:87962a9616252dae748e1af55b062836e50fa3abfb81d6e6f4dbeff3cdf429f8 AS build
+# What this stage leaves behind, untagged, MROS removes after the build (`ensure_orx_image`).
+LABEL mros.build=orx-stage
+COPY src/orx.rs /build/src/orx.rs
+COPY workers/evaluation/orx /build/workers/evaluation/orx
+WORKDIR /build/workers/evaluation/orx
+RUN cargo build --release --locked --offline && cp target/release/orx /orx
+
+FROM scratch
+COPY --from=build /orx /orx

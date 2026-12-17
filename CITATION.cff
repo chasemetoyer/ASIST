@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use A.S.I.S.T. in your research, please cite it with these metadata."
+type: software
+title: "A.S.I.S.T.: a local-first lab for AI research agents"
+abstract: >-
+  A.S.I.S.T. (Autonomous Synthesis and Iterative Self-Training Lab) is a local-first macOS lab
+  where coding agents (Codex, Claude Code and OpenCode) pursue research objectives inside a
+  sandbox, under mandates the user signs, with every model call metered against a ceiling. It
+  keeps each experiment's provenance, records every event, judges completion by its own checks,
+  and integrates Harness² to propose and evaluate revisions of an agent's working method. In
+  A.S.I.S.T., self-training means the lab revises its agents' working methods: their prompts,
+  guardrails, skills and tool guidance. It never trains a model's weights.
+authors:
+  - family-names: Metoyer
+    given-names: Chase
+repository-code: "https://github.com/chasemetoyer/ASIST"
+license: MIT
+version: 0.2.0
+keywords:
+  - AI research agents
+  - autonomous research
+  - agent harness
+  - local-first
+  - macOS

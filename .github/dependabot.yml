@@ -1,0 +1,12 @@
+# Keeps the workflow's pinned actions current. Cargo and npm dependencies are pinned and reviewed
+# by hand (CONTRIBUTING.md), and the worker images' digests are part of what an approval records,
+# so neither is updated automatically.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

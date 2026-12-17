@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="A.S.I.S.T.">
+  <!-- A.S.I.S.T.'s mark: the app icon's paper tile and serif "A" (scripts/make-icon.swift), as vector shapes. -->
+  <rect x="0.6" y="0.6" width="98.8" height="98.8" rx="22.5" fill="#f7f5f0" stroke="#c6c3be" stroke-width="1.2"/>
+  <g fill="#1b1a17">
+    <polygon points="46,18 56,18 79,78 67,78"/>
+    <polygon points="46,18 50.5,18 30,78 25.5,78"/>
+    <polygon points="35,56 62,56 62,61 35,61"/>
+    <polygon points="18,76 37,76 37,80 18,80"/>
+    <polygon points="60,76 87,76 87,80 60,80"/>
+  </g>
+</svg>

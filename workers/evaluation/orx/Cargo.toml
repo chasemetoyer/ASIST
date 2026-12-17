@@ -1,0 +1,20 @@
+# MROS's own `orx`, alone, for R1's evaluation container (docs/EVALUATION.md). `main.rs`
+# includes src/orx.rs itself, the file MROS's binary runs as `orx`, and Cargo.lock pins the
+# crates MROS is built with (a unit test checks each one's version and checksum). MROS builds
+# it in Colima with no network (`src/evaluation.rs`), from crates vendored out of your local
+# cargo cache (`workers/evaluation/vendor-orx.sh`).
+[package]
+name = "mros-orx"
+version = "0.2.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "orx"
+path = "main.rs"
+
+[dependencies]
+serde_json = "1"
+
+# Its own workspace: never part of MROS's build.
+[workspace]

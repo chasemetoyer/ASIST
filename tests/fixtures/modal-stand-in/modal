@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""A stand-in for Modal's CLI in MROS's tests (R3.4): `modal run <launcher> --sweep <plan>` (or
+`--spec <plan>`) runs MROS's launcher here, against the stand-in SDK beside it (`stub/modal`),
+whose Sandboxes are local processes. It contacts nobody, and no real Modal client is imported.
+"""
+import importlib.util
+import os
+import sys
+
+here = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(here, "stub"))
+args = sys.argv[1:]
+if args[:1] == ["--version"]:
+    print("modal client version: 1.6.2 (MROS's test stand-in)")
+    sys.exit(0)
+if len(args) == 4 and args[0] == "run" and args[2] in ("--sweep", "--spec"):
+    spec = importlib.util.spec_from_file_location("mros_launcher", args[1])
+    launcher = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(launcher)
+    import modal
+
+    entry = modal.App.entrypoints[-1]
+    entry(**{args[2][2:]: args[3]})
+    sys.exit(0)
+sys.exit("the stand-in runs `modal run <launcher> --sweep|--spec <file>` only")

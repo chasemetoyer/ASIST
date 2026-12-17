@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": false,
+  "share": "disabled",
+  "provider": {
+    "meta": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Meta Model API (through the MROS gateway)",
+      "options": { "baseURL": "{env:MROS_GATEWAY_URL}", "apiKey": "{env:MROS_GATEWAY_TOKEN}" },
+      "models": {
+        "muse-spark-1.3": { "name": "Muse Spark 1.3", "tool_call": true, "reasoning": true, "limit": { "context": 1048576, "output": 131072 } },
+        "muse-wonder-1.0": { "name": "Muse Wonder 1.0", "tool_call": true, "reasoning": true, "limit": { "context": 1048576, "output": 131072 } },
+        "muse-spark-1.3-contributor": { "name": "Muse Spark 1.3 (contributor)", "tool_call": true, "reasoning": true, "limit": { "context": 1048576, "output": 131072 } }
+      }
+    },
+    "baseten": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Baseten Model APIs (through the MROS gateway)",
+      "options": { "baseURL": "{env:MROS_GATEWAY_URL}", "apiKey": "{env:MROS_GATEWAY_TOKEN}" },
+      "models": {
+        "meta-models/muse-spark-open-1026": { "name": "Muse Spark Open", "tool_call": true, "reasoning": true, "limit": { "context": 1048576, "output": 131072 } }
+      }
+    }
+  }
+}

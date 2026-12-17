@@ -1,0 +1,12 @@
+{
+  "worker": "colima",
+  "engine": "29.5.2",
+  "platform": "linux/arm64",
+  "harness2": { "source": "/Users/chasemetoyer/Desktop/harness2", "commit": "6868817518876de8fd170c6a8354daca273b6191", "uncommittedPathsIgnored": 0 },
+  "image": { "tag": "mros-harness2:686881751887", "id": "sha256:b02f3e5e87b8e617ec7195cd4f740daaa2a75dbf7d0a41c720a6890e8795a058", "base": "ghcr.io/astral-sh/uv@sha256:e5b65587bce7de595f299855d7385fe7fca39b8a74baa261ba1b7147afa78e58" },
+  "command": ["harness2-demo", "--output", "/work/out", "--k", "2", "--mode", "both"],
+  "isolation": { "network": "none", "user": "10001:10001", "mounts": "none", "env": "none",
+                 "capabilities": "none", "noNewPrivileges": true, "readOnlyRoot": true,
+                 "cpus": 2, "memory": "2g", "pids": 256 },
+  "exitStatus": 0
+}

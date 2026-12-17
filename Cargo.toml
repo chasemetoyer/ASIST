@@ -1,0 +1,70 @@
+[package]
+name = "mros"
+version = "0.2.0"
+edition = "2021"
+description = "A.S.I.S.T. (engine: MROS), a local-first macOS lab for AI research agents"
+license = "MIT"
+repository = "https://github.com/chasemetoyer/ASIST"
+readme = "README.md"
+publish = false
+
+[[bin]]
+name = "mros"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time", "fs", "process", "sync", "signal"] }
+axum = { version = "0.8", features = ["ws"] }
+futures = "0.3"
+tokio-stream = { version = "0.1", features = ["sync", "io-util"] }
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip: a float written as text reads back as the very same number, so a signed
+# record's hash survives the store (R2.10: Wonder's calibration failed its signature without it).
+serde_json = { version = "1", features = ["float_roundtrip"] }
+anyhow = "1"
+dirs = "5"
+uuid = { version = "1", features = ["v4"] }
+# bundled: compiles SQLite from source, so the app has no system library dependency.
+rusqlite = { version = "0.32", features = ["bundled"] }
+rust-embed = "8"
+mime_guess = "2"
+portable-pty = "0.9"
+# Process-group signals and liveness checks for runs and agent turns.
+libc = "0.2"
+# Integrity hashes of run logs, source patches and untracked files.
+sha2 = "0.10"
+# Signatures on the records that carry authority (approvals, declarations, endpoints).
+hmac = "0.12"
+# The model gateway's upstream client. On macOS native-tls is Apple's TLS stack.
+reqwest = { version = "0.12", default-features = false, features = ["native-tls", "stream", "json"] }
+# The harness registry reads refinement runs' archives in memory (never unpacked). 0.4.45+
+# fixes RUSTSEC-2026-0067/0068; xattr support is only for unpacking, so it is off.
+tar = { version = "0.4.46", default-features = false }
+# Line diffs between harness versions.
+similar = "3.2.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# The window: tao owns the main-thread run loop, wry hosts the UI in WKWebView.
+tao = "0.37"
+wry = "0.57"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSGraphics", "NSResponder", "NSView", "NSVisualEffectView", "NSWindow"] }
+# Secret values live in the login Keychain (Security.framework), not in the store.
+security-framework = "3"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = "thin"
+strip = "debuginfo"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+# I1.3a: dependencies (sha2, hmac, serde_json…) optimized in debug builds, where the read budgets are
+# timed (release builds have no test mode); MROS's own code stays unoptimized, so a debug timing
+# still overstates a release one.
+opt-level = 2

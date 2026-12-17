@@ -1,0 +1,92 @@
+# U1's gate: the reference run's 80 images (40 states, both themes) as you approved them on 2026-11-08 (U1-V1,
+# docs/U1-GATE-RESULTS.md Part 4): the gate's final run, on 658dd71's UI code, the same as ff97589's.
+# SHA-256, then theme/page, as in u15-stable-images.txt.
+# The 50 states two runs of U1.5 drew byte for byte the same. Settings (both themes) changed by design in U1.6, and
+# the empty date fields in the Tasks and Activity empty states draw the day's date.
+41065ea12fb972cf37942db6ba6d9cfab20dc3b8afedee4797b7d0ad9be06260  dark/activity-empty-mock.png
+a04ce5de11ee12b6c4e432c50790d8dff788d9245b30a9d2905fa3f8f00c9b41  dark/chat-dock-terminal.png
+6d5c65b3e4b6ca830a4d7c6beb783eb99a5a2f924646ee31026c8c4f914ce1c3  dark/chat-echo.png
+1ea4b663c5025275cedb873c7380f0d485650265b5c1c391c64128a01868b3e1  dark/chat-pane-artifacts.png
+b8a60dfbffe5ad57893fc3ea4de673d61b09588811e138193fe9780ff0344ba2  dark/chat-pane-experiments-mock.png
+27dbab208eaa33d89dd4a37656fe028ec78f06e3b77291a188d6b1cc8d0ac7f9  dark/chat-pane-experiments-tree-mock.png
+4a5384a7b5a7d75ce2baf2bfa110c4ed7c037d1a782c31283ea1dc45aeff2292  dark/chat-pane-experiments.png
+c2170fc2d2928c8593eb41d9429cabb89ac45f649a711968f632ca8bea3b7ea5  dark/chat-pane-files-mock.png
+5242d5518850285248ab9eb691f5f5729e7080e8d2eba804b8686ab7019b0c13  dark/chat-pane-files-preview-mock.png
+1ac22250920260de7aa3eeddb0f6d7a438f07d98b922267ea8bd05df095c6b61  dark/chat-pane-files-private.png
+e43bc68df770daed0e479d4dd620bd74370bfb6abc803ec1f47dcf8f1a2ca3cc  dark/chat-pane-files.png
+a7defedd7d3d5c86a8e206e1fd17533dde90f728268e74bd611896b4e51d27da  dark/chat-pane-research-choice-mock.png
+eb9891c413d11ea7b43ec59437c5f3d8d43b2d9dd37f3c81746fe9925e66794f  dark/chat-pane-research-mock.png
+b0bb402b59ab5e8e4a15bc1be2f5160f76bee1dd916cd2032e342c31dca2bc14  dark/chat-pane-research.png
+1a5afcc9563f73465b6b72ef8b5aaeb116a4d1512bca449068af4359ce89325f  dark/chat.png
+f6ca327e7da0eec444b176353152d5f9e16a4573ca13bb45e8ee704022ef4d72  dark/compute.png
+ac2377bece218ae88e085934e1d41b5991df87448a37292f0ad8958f98f4270e  dark/environment.png
+b9d39aea6e8eb3caafd0f3ea0489a73d85dd58d3fece2ee9d98ca7ea7d1416dd  dark/experiments-empty-mock.png
+56b531331ec451d2cbe1cb7ddf98d24092977b622f60d60a717521853929ee60  dark/experiments.png
+9c4a2cbf6c592585bf73f9eb5e6193aa8d1dcc45779ce4003709a831ec7cc99b  dark/instances-empty-mock.png
+db4ea51fd985988524cd6e9ee41e4169b804430758558aaf03ad0a3a2542de68  dark/instances.png
+7b65aadef5fc8085ef61f5c303dccfc031129b1915b98b9bedc2244f0adecbc8  dark/research-memory-empty-mock.png
+8f3c0d6c345562bedef67cd41fd0f38e3420f307dc0ead4b66e248cb7fbea053  dark/settings.png
+b77a7f69018a9286b4cc29678d8c2bc5645839d91ac66f62768901399fb758e8  dark/skills.png
+8ed5e4016978c4f3ee20fc90c31fb9a97d6f4308d02ddec1f01356c82d1a64b2  dark/tasks-empty-mock.png
+7b8657cfb6f8cda6d3230472a30095637b5b98f00df6e4883e2bd682932b4f20  light/activity-empty-mock.png
+3ef74393ec9b997f327687e4699d23912fec6b5258cf8b30a8c077e8d19bf444  light/chat-dock-terminal.png
+53894bd5f39d4de11bece3ff346414b58c81ef573379d1944beb2d83c0aee016  light/chat-echo.png
+54a5354b1c9e975fa66654e1de86c699a17dfb5df5ac4ab7c4f0f9208f6c94e6  light/chat-pane-artifacts.png
+d2be4810f061da53367858bfc03f7651f2f94259cca6ea61aad56e19018f8fb3  light/chat-pane-experiments-mock.png
+7859366015f235fd0779e718e2f004b064981c21bfc003e867d5a14b90b9efbb  light/chat-pane-experiments-tree-mock.png
+cf20e8515992febae9d148bee8e5806d8ab91341cbb8650b72adea3b21a8b3a2  light/chat-pane-experiments.png
+158734c3594d0d72e0325431b77c37abfbeea303924b7c37adfa428aaf82a199  light/chat-pane-files-mock.png
+9a9eae572a5b49709241639500d0962f9a78f874c0cbfdff2486f3dd90f2cecc  light/chat-pane-files-preview-mock.png
+c60be2c7d7a245fc8cbcf42a74ffa446bc82824b1d100a7e2ad777de6559de34  light/chat-pane-files-private.png
+6ba39b5210357e9b5fe4a348adb25901dbc3063729fc01a2d81780ec941d6fb7  light/chat-pane-files.png
+ba80e155d047456cc480a88ccbbce3b53400e712473091e2bae601f6d9adc687  light/chat-pane-research-choice-mock.png
+d638e7bd9d8154d9977e335b0c7e8808df757c02dcbb20c0faa92afbb140f259  light/chat-pane-research-mock.png
+2762deb7d3fc6aab5913edfce45e3725ab578ff37ff241cdb0388aca597fd8ad  light/chat-pane-research.png
+baf4ec6dae9fb97fb7ff4d43ad89f3a2f79fd69119eb14193df995ddb977927d  light/chat.png
+98cf8bde6d9a064b184a0af12fac3da34f7f4208de345299d0ff088465dcc23a  light/compute.png
+9a99c36f42782ceb1396cbb4759944ac5a7540db975644557e2f3f92c033914a  light/environment.png
+4cb9e73284e61c1963ba4a0c827362941817b48666d9ceb3ff8f8deada21a3c9  light/experiments-empty-mock.png
+7d0cfbc5ec5b4d8bbe04fbf46d0dc07b0e1e0e2809c67e81f77f55d76318e29e  light/experiments.png
+1ad801a56d50fac85c499573bacac19ff1ec752487d3830eb5db78399796044d  light/instances-empty-mock.png
+166786bf6c3bf4d2aed37adfa43c540f991a48a36e000e28999a9c9eac8322c5  light/instances.png
+56c0ee2194e4900f984a1fda9ced80cabaa1848f45424086f7f55715b31a9b06  light/research-memory-empty-mock.png
+4cb4e92576486679aa9c5697b2443539ecc8420e31159d4b17350d52ff7c8cf7  light/settings.png
+733a4bb1859d101f910a682bb8f13cf7ff3c23e47b313fecde9471d5c6a2a875  light/skills.png
+92e8fee7befbfcb16bdf2eaa545d80bb0bb0fa8c0f24d64ed22b954ef1194ab8  light/tasks-empty-mock.png
+# The 30 that hold values changing every run (ids, temporary folders, a port, times): these files as approved,
+# never reproducible byte for byte. Harness Evolution's three states show the canary form as U1.6 left it.
+f337852c64a5a2859104ed2f9bcf0d4af3607bd4bbfa8c275019f96e0cb0cdcb  dark/activity.png
+15daee217b98ebd0ccd030fafe71ef8c9fca4b020675a0178d244b337e8b6c10  dark/agent-control-center-cards-mock.png
+172b7e3372980a1f7fd19ee94a95c0aca712ba415bd30a38b1d484d222250b0e  dark/agent-control-center-profile.png
+bf06a86dee16c62b17b243e46d179df5503e49eb31fec6a905759ad1e8efad90  dark/agent-control-center-ticket.png
+16a589aaf0909b677604364c3d8d8c13c683381d9372c5cb82fc69bc109ac56f  dark/agent-control-center.png
+e298ecb3a2930e587c7e76c5f9ffd3bf8f24591c40a670b6c77f3a17211dffa6  dark/chat-pane-research-continued-mock.png
+e919134567eae6bec2dc5c1866e5cdc0a558a1009bb559384f3f90b246ee3686  dark/experiments-detail.png
+27aeec72f1719e93846413c1514cdc9cd1ec9437ae12979f54210f8ea65c4478  dark/harness-evolution-cards-mock.png
+ddf2b93159456042b735ce94f16517c0f8109949f342198487ff33410c55a2b7  dark/harness-evolution-version.png
+e51b12afd2e082e11d872e414124902359d40955ad57aaf959598ca971b18bbb  dark/harness-evolution.png
+98a0cdd2874858afb61fb405251800de6668c8d9392c91f4fae41700d6abbf6b  dark/providers-and-spending.png
+bf1cf7e697de2061886b86056c1187352a6ca0c5a7afb811dfe47be28f7c88f7  dark/research-memory-inspector.png
+58ca019a35a93fc8974f51a9870b6032b15c61d91064565486613ce42ec0444e  dark/research-memory.png
+c8ba7528d00d837c3e7892f6ab41ac2c3e95fc081f2e947f50b5d5ce84c4a7a1  dark/tasks-inspector.png
+bcedaa827dd98fd766fd2a09ddd71f655b663a4e24b119a36b4b957065cd2f8b  dark/tasks.png
+067256d15c26d553bc81f74d7fd19b819e0f75d61424d6b72ad707c10eeb4a10  light/activity.png
+c017306cd80e0aad684d03bcf247dce171936700a9a8eb9692624a5dfec9f2ea  light/agent-control-center-cards-mock.png
+e258a6f8dab09c8e858429cfeee186b19cf645e6777dd666901d387b228678b0  light/agent-control-center-profile.png
+d61d467ae3404fb0ed10f15039ce6cb1fce708a1cd6389e9c318316cc1f65d9b  light/agent-control-center-ticket.png
+ba8efecaa5cd7d2eacf3f47c21ae92ff44c6e1011c76de649860c2bc2b81f56d  light/agent-control-center.png
+8dfd9a79c13ffd46f196c158f2b418826638a571c08f1a85e929d3427374d435  light/chat-pane-research-continued-mock.png
+7fbd770fe8b579abaf96e049199a633ae1bec8fd9613476e8bfd52bcc856ccb0  light/experiments-detail.png
+5f4224132eb2b4d4c52d0ff3280222baec2510338ba434b67eba61f11fe8ae8e  light/harness-evolution-cards-mock.png
+0bda8e68efa7018f8007bb69c6a9462a8680e98065dc3b87bbd6def92b5c410b  light/harness-evolution-version.png
+12c64499efe1bbec3b15f37f029b1583e75a8c09544da1b510c9aa0a7a569793  light/harness-evolution.png
+683871f0a2e7d68746abf67d878b7bf9e1e71dc5dc0910a3c5da624478b57943  light/providers-and-spending.png
+9ca53e9eb07b62cf25f5362691b7c061d19b7195db2e499bca0c1beaca84d52c  light/research-memory-inspector.png
+7ef2152173870c6f73178aa08a28ad09a55dc18866043ce722109e2117c5db72  light/research-memory.png
+66d46dba6e6771d8f848deacd668ef1f0d28bc020cc135b8ceb0045022266bf9  light/tasks-inspector.png
+fbad717ea16265db3828d1d1b64e44eb019f46231033bf0ed5a23b247cb954cf  light/tasks.png
+# After U1 (docs/AFTER-U1.md), approved by you on 2026-11-08 ("Approve them"): the Research pane in both themes after the
+# research list's fix, its empty state where the two images above showed "mandate md_synthetic not found". These two
+# replace those; two runs drew them byte for byte the same.
+fb649a6c605e718369bccba3fdd54b3eab71efd3f369b20296a7ac985cf14b42  light/chat-pane-research.png
+5e135e2d85ef8e0a9f7b001ca4afe607c802a4faf44d0110c3083dadf9b87b43  dark/chat-pane-research.png

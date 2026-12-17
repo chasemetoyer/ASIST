@@ -1,0 +1,9 @@
+# Language statistics: the docs count as documentation, the lockfiles as generated.
+docs/** linguist-documentation
+Cargo.lock linguist-generated
+workers/evaluation/orx/Cargo.lock linguist-generated
+ui/package-lock.json linguist-generated
+
+# Binary assets.
+*.png binary
+*.icns binary

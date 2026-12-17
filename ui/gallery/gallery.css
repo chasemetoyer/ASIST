@@ -1,0 +1,4 @@
+/* The gallery's styles: the app's theme, with Tailwind told to scan the app's source, since the
+   gallery's Vite root (ui/gallery) is not the app's. */
+@import "../src/styles/theme.css";
+@source "../src";
